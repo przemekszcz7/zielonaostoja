@@ -1,0 +1,6 @@
+{
+  "name": "Zielona Ostoja",
+  "description": "Luksusowy całoroczny resort domów nad jeziorem na Szlaku Wielkich Jezior Mazurskich.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

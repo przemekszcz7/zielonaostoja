@@ -1,0 +1,1760 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zielona Ostoja | Luksusowe Domy Całoroczne na Mazurach</title>
+  
+  <meta name="description" content="Zielona Ostoja - Ekskluzywne, całoroczne domy nad samym jeziorem z prywatną linią brzegową w Prażmowie koło Rynu. Prywatny pomost, balia, kajaki i skuter Kawasaki ST 160." />
+  <meta name="keywords" content="Zielona Ostoja, domy nad jeziorem, Mazury domki, luksusowy resort Mazury, wynajem domków Ryn, domki z pomostem, skuter wodny Mazury, Prażmowo" />
+  
+  <!-- Open Graph -->
+  <meta property="og:title" content="Zielona Ostoja | Luksusowe Domy Całoroczne na Mazurach" />
+  <meta property="og:description" content="Odkryj luksus ciszy i natury. Całoroczne domy premium z własną linią brzegową, pomostem i jacuzzi na Szlaku Wielkich Jezior." />
+  <meta property="og:image" content="https://i.ibb.co/VWgqqGHS/717201021-122105435763345131-8468601345327130512-n.jpg" />
+  <meta property="og:type" content="website" />
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/jpeg" href="https://i.ibb.co/tTfy5fd0/714851103-2345270416001760-8385716424285343026-n.jpg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400..700;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --white: #ffffff;
+      --offwhite: #fdfdfb;
+      --cream: #f9f9f6;
+      --light-green: #eef4ed;
+      --sage: #8fa89b;
+      --forest: #1b332c;
+      --forest-light: #2b483e;
+      --olive: #556b2f;
+      --wood: #c5a880;
+      --wood-dark: #a28357;
+      --gray-light: #f3f4f6;
+      --gray-medium: #6b7280;
+      --gray-dark: #1f2937;
+      --font-sans: 'Inter', sans-serif;
+      --font-serif: 'Playfair Display', serif;
+      --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--offwhite);
+      color: var(--gray-dark);
+      line-height: 1.7;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: var(--font-serif);
+      color: var(--forest);
+      font-weight: 500;
+      line-height: 1.25;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* Elegant Waves & Decor */
+    .decor-wave {
+      display: block;
+      width: 100%;
+      height: 40px;
+      color: var(--cream);
+      fill: currentColor;
+    }
+    .decor-wave.reverse {
+      transform: scaleY(-1);
+    }
+    .decor-wave.forest-bg {
+      color: var(--forest);
+    }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 28px;
+      border-radius: 40px;
+      font-size: 14px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      transition: var(--transition);
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .btn-primary {
+      background-color: var(--forest);
+      color: var(--white);
+    }
+    .btn-primary:hover {
+      background-color: var(--forest-light);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(27, 51, 44, 0.15);
+    }
+    .btn-secondary {
+      background-color: transparent;
+      color: var(--forest);
+      border-color: var(--sage);
+    }
+    .btn-secondary:hover {
+      background-color: var(--light-green);
+      transform: translateY(-2px);
+    }
+    .btn-wood {
+      background-color: var(--wood);
+      color: var(--white);
+    }
+    .btn-wood:hover {
+      background-color: var(--wood-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 20px rgba(197, 168, 128, 0.25);
+    }
+
+    /* Header & Navigation */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1000;
+      background: rgba(253, 253, 251, 0.9);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(27, 51, 44, 0.05);
+      transition: var(--transition);
+    }
+    .nav-wrapper {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 80px;
+    }
+    .logo-link {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-img {
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      border: 2px solid var(--white);
+      box-shadow: 0 4px 10px rgba(27, 51, 44, 0.1);
+      object-fit: cover;
+    }
+    .logo-text {
+      font-family: var(--font-serif);
+      font-size: 20px;
+      letter-spacing: 0.5px;
+      color: var(--forest);
+      font-weight: 600;
+    }
+    .nav-menu {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+    .nav-item {
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--forest);
+      opacity: 0.85;
+      letter-spacing: 0.3px;
+      position: relative;
+    }
+    .nav-item::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 0;
+      width: 0;
+      height: 1.5px;
+      background-color: var(--wood);
+      transition: var(--transition);
+    }
+    .nav-item:hover {
+      opacity: 1;
+      color: var(--wood-dark);
+    }
+    .nav-item:hover::after {
+      width: 100%;
+    }
+    .nav-phone {
+      background: var(--light-green);
+      padding: 8px 16px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--forest);
+      border: 1px solid rgba(27, 51, 44, 0.08);
+    }
+    .nav-phone:hover {
+      background: var(--forest);
+      color: var(--white);
+    }
+
+    /* Mobile Menu Burger Hack */
+    .menu-checkbox {
+      display: none;
+    }
+    .menu-btn {
+      display: none;
+      cursor: pointer;
+      flex-direction: column;
+      gap: 5px;
+      width: 30px;
+      padding: 4px;
+      z-index: 1010;
+    }
+    .menu-btn span {
+      display: block;
+      height: 2px;
+      width: 100%;
+      background-color: var(--forest);
+      transition: var(--transition);
+    }
+
+    /* Fullscreen Hero */
+    .hero {
+      position: relative;
+      height: 100vh;
+      min-height: 650px;
+      display: flex;
+      align-items: center;
+      color: var(--white);
+      overflow: hidden;
+      background: #111;
+    }
+    .hero-bg {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.55;
+    }
+    .hero-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(180deg, rgba(27, 51, 44, 0.2) 0%, rgba(27, 51, 44, 0.8) 100%);
+      z-index: 1;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 800px;
+      margin-top: 60px;
+    }
+    .hero-title {
+      font-size: clamp(40px, 7vw, 76px);
+      color: var(--white);
+      letter-spacing: -1px;
+      margin-bottom: 16px;
+      animation: fadeIn 1.2s ease-out;
+    }
+    .hero-subtitle {
+      font-size: clamp(16px, 2.5vw, 22px);
+      font-weight: 300;
+      opacity: 0.95;
+      margin-bottom: 32px;
+      max-width: 640px;
+      letter-spacing: 0.5px;
+    }
+    .hero-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 40px;
+    }
+    .badge {
+      background: rgba(255, 255, 255, 0.12);
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 8px 16px;
+      border-radius: 30px;
+      font-size: 12px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: var(--white);
+    }
+    .badge-icon {
+      color: var(--wood);
+      font-weight: bold;
+    }
+    .hero-actions {
+      display: flex;
+      gap: 16px;
+    }
+
+    /* Section Styling */
+    section {
+      padding: 100px 0;
+      position: relative;
+    }
+    .section-cream {
+      background-color: var(--cream);
+    }
+    .section-white {
+      background-color: var(--white);
+    }
+    .section-forest {
+      background-color: var(--forest);
+      color: var(--cream);
+    }
+    .section-forest h2, .section-forest h3 {
+      color: var(--white);
+    }
+    .section-header {
+      max-width: 650px;
+      margin-bottom: 60px;
+    }
+    .section-tag {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: var(--wood-dark);
+      font-weight: 600;
+      margin-bottom: 12px;
+      display: block;
+    }
+    .section-title {
+      font-size: clamp(28px, 4vw, 42px);
+      margin-bottom: 18px;
+    }
+    .section-desc {
+      color: var(--gray-medium);
+      font-size: 15px;
+    }
+    .section-forest .section-desc {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* O Nas Section */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .about-text p {
+      font-size: 16px;
+      color: var(--gray-dark);
+      margin-bottom: 24px;
+    }
+    .about-points {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+      margin-top: 32px;
+    }
+    .about-point-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 500;
+      font-size: 14px;
+      color: var(--forest-light);
+    }
+    .about-point-circle {
+      width: 10px;
+      height: 10px;
+      background-color: var(--wood);
+      border-radius: 50%;
+    }
+    .about-img-frame {
+      position: relative;
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 15px 35px rgba(27, 51, 44, 0.08);
+      background-color: var(--cream);
+    }
+    .about-img {
+      width: 100%;
+      height: auto;
+      object-fit: cover;
+      border-radius: 16px;
+      transition: var(--transition);
+    }
+    .about-img-frame:hover .about-img {
+      transform: scale(1.03);
+    }
+
+    /* Nasze Domy Section */
+    .houses-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 50px;
+      align-items: center;
+    }
+    .house-visual {
+      position: relative;
+    }
+    .house-main-card {
+      background: var(--white);
+      border-radius: 20px;
+      border: 1px solid rgba(27, 51, 44, 0.06);
+      padding: 12px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.03);
+    }
+    .house-main-img {
+      border-radius: 14px;
+      width: 100%;
+      height: 400px;
+      object-fit: cover;
+    }
+    .house-badge-floating {
+      position: absolute;
+      top: 30px;
+      right: 30px;
+      background: var(--forest);
+      color: var(--white);
+      padding: 10px 20px;
+      border-radius: 30px;
+      font-family: var(--font-serif);
+      font-size: 15px;
+      box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+    .features-list {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    .feature-card {
+      background: var(--white);
+      border: 1px solid rgba(27, 51, 44, 0.05);
+      border-radius: 12px;
+      padding: 18px;
+      display: flex;
+      gap: 16px;
+      transition: var(--transition);
+    }
+    .feature-card:hover {
+      transform: translateX(6px);
+      border-color: var(--wood);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.02);
+    }
+    .feature-icon-box {
+      width: 44px;
+      height: 44px;
+      border-radius: 50%;
+      background: var(--light-green);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--forest);
+      flex-shrink: 0;
+    }
+    .feature-info h4 {
+      font-size: 15px;
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+    .feature-info p {
+      font-size: 13px;
+      color: var(--gray-medium);
+    }
+
+    /* Atrakcje Grid */
+    .attractions-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 20px;
+    }
+    .attraction-card {
+      background: var(--white);
+      border: 1px solid rgba(27, 51, 44, 0.04);
+      border-radius: 16px;
+      padding: 24px;
+      text-align: center;
+      transition: var(--transition);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .attraction-card:hover {
+      transform: translateY(-5px);
+      border-color: var(--wood);
+      box-shadow: 0 10px 30px rgba(27, 51, 44, 0.04);
+    }
+    .attraction-icon {
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      background: var(--cream);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--forest);
+      margin-bottom: 16px;
+      font-size: 24px;
+      border: 1px solid rgba(27, 51, 44, 0.05);
+      transition: var(--transition);
+    }
+    .attraction-card:hover .attraction-icon {
+      background: var(--forest);
+      color: var(--white);
+    }
+    .attraction-card h3 {
+      font-size: 16px;
+      margin-bottom: 8px;
+    }
+    .attraction-card p {
+      font-size: 13px;
+      color: var(--gray-medium);
+    }
+
+    /* Kawasaki Section */
+    .kawasaki-wrapper {
+      display: grid;
+      grid-template-columns: 1fr;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .kawasaki-img-box {
+      background-color: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 20px;
+      padding: 16px;
+    }
+    .kawasaki-img {
+      border-radius: 12px;
+      width: 100%;
+      height: auto;
+      max-height: 420px;
+      object-fit: cover;
+    }
+    .price-cards {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 24px 0;
+    }
+    .price-card {
+      background: rgba(255, 255, 255, 0.04);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      padding: 20px;
+      border-radius: 12px;
+      text-align: center;
+    }
+    .price-card.featured {
+      border-color: var(--wood);
+      background: rgba(197, 168, 128, 0.05);
+    }
+    .price-label {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      opacity: 0.7;
+      margin-bottom: 8px;
+    }
+    .price-value {
+      font-family: var(--font-serif);
+      font-size: 24px;
+      color: var(--wood);
+      font-weight: 600;
+    }
+    .no-license-card {
+      background: rgba(197, 168, 128, 0.1);
+      border: 1px dashed var(--wood);
+      padding: 24px;
+      border-radius: 14px;
+      margin-top: 32px;
+    }
+    .no-license-card h4 {
+      font-size: 16px;
+      margin-bottom: 8px;
+      color: var(--wood);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .no-license-card p {
+      font-size: 13px;
+      opacity: 0.9;
+    }
+    .no-license-price {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--white);
+      margin-top: 10px;
+    }
+
+    /* Balia Section */
+    .balia-wrapper {
+      display: grid;
+      grid-template-columns: 1fr;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .balia-text-content {
+      padding-right: 0;
+    }
+    .balia-price-box {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin: 24px 0;
+      background: var(--cream);
+      padding: 16px 24px;
+      border-radius: 12px;
+      border-left: 4px solid var(--wood);
+    }
+    .balia-price-value {
+      font-family: var(--font-serif);
+      font-size: 28px;
+      color: var(--forest);
+      font-weight: bold;
+    }
+    .balia-points {
+      margin-bottom: 30px;
+    }
+    .balia-point {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .balia-img-container {
+      background: var(--cream);
+      border: 1px solid rgba(27, 51, 44, 0.05);
+      padding: 14px;
+      border-radius: 20px;
+    }
+    .balia-img-frame {
+      border-radius: 12px;
+      overflow: hidden;
+      height: 380px;
+    }
+    .balia-img-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    /* Lokalizacja Grid */
+    .locations-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .location-card {
+      background: var(--cream);
+      border: 1px solid rgba(27, 51, 44, 0.04);
+      padding: 28px 20px;
+      border-radius: 16px;
+      text-align: center;
+      transition: var(--transition);
+    }
+    .location-card:hover {
+      background: var(--white);
+      border-color: var(--wood);
+      transform: translateY(-4px);
+    }
+    .location-card h3 {
+      font-size: 28px;
+      color: var(--forest);
+      margin-bottom: 6px;
+    }
+    .location-card p {
+      font-size: 13px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--wood-dark);
+    }
+
+    /* Expandable Gallery CSS Hack */
+    .gallery-wrapper {
+      position: relative;
+    }
+    .gallery-toggle {
+      display: none;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+    }
+    .gallery-item {
+      background-color: var(--cream);
+      border: 1px solid rgba(27, 51, 44, 0.05);
+      border-radius: 14px;
+      overflow: hidden;
+      aspect-ratio: 4/3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px;
+      box-shadow: 0 4px 15px rgba(27, 51, 44, 0.01);
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .gallery-item:hover {
+      transform: translateY(-5px);
+      border-color: var(--wood);
+      box-shadow: 0 15px 30px rgba(27, 51, 44, 0.06);
+    }
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      border-radius: 8px;
+    }
+    .gallery-item.hidden-item {
+      display: none;
+    }
+    .gallery-btn-wrapper {
+      text-align: center;
+      margin-top: 40px;
+    }
+    .gallery-label-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background-color: var(--forest);
+      color: var(--white);
+      padding: 14px 32px;
+      border-radius: 40px;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+      transition: var(--transition);
+      user-select: none;
+    }
+    .gallery-label-btn:hover {
+      background-color: var(--forest-light);
+      transform: translateY(-2px);
+    }
+    
+    /* Active expansion when checkbox is checked */
+    .gallery-toggle:checked ~ .gallery-grid .gallery-item.hidden-item {
+      display: flex;
+      animation: fadeIn 0.5s ease;
+    }
+    .gallery-toggle:checked ~ .gallery-btn-wrapper {
+      display: none;
+    }
+
+    /* CSS Pure Lightbox System */
+    .lightbox {
+      display: none;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(27, 51, 44, 0.96);
+      z-index: 2000;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+    .lightbox:target {
+      display: flex;
+      opacity: 1;
+    }
+    .lightbox-close-zone {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      cursor: default;
+    }
+    .lightbox-content {
+      position: relative;
+      max-width: 90%;
+      max-height: 85%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      z-index: 2010;
+    }
+    .lightbox-img {
+      max-width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
+      border-radius: 8px;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+    }
+    .lightbox-close-btn {
+      position: absolute;
+      top: -45px;
+      right: 0;
+      color: var(--white);
+      font-size: 36px;
+      text-decoration: none;
+      line-height: 1;
+    }
+    .lightbox-close-btn:hover {
+      color: var(--wood);
+    }
+
+    /* Opinie / Testimonials */
+    .booking-highlight {
+      background: var(--light-green);
+      border: 1px solid rgba(27, 51, 44, 0.08);
+      border-radius: 16px;
+      padding: 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      margin-bottom: 40px;
+      max-width: 600px;
+    }
+    .booking-score {
+      font-family: var(--font-serif);
+      font-size: 32px;
+      font-weight: bold;
+      color: var(--forest);
+      background: var(--white);
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--wood);
+      flex-shrink: 0;
+    }
+    .booking-text h4 {
+      font-size: 16px;
+      font-weight: 600;
+      margin-bottom: 2px;
+    }
+    .booking-text p {
+      font-size: 13px;
+      color: var(--gray-medium);
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .review-card {
+      background: var(--white);
+      border: 1px solid rgba(27, 51, 44, 0.04);
+      padding: 30px;
+      border-radius: 16px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: var(--transition);
+    }
+    .review-card:hover {
+      border-color: var(--sage);
+      transform: translateY(-3px);
+      box-shadow: 0 10px 25px rgba(27, 51, 44, 0.03);
+    }
+    .review-quote {
+      font-size: 14px;
+      color: var(--gray-dark);
+      margin-bottom: 24px;
+      position: relative;
+      z-index: 1;
+      font-style: italic;
+    }
+    .review-author {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .review-author-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: var(--light-green);
+      color: var(--forest);
+      font-weight: 600;
+      font-size: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .review-author-info h5 {
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .review-author-info p {
+      font-size: 11px;
+      color: var(--gray-medium);
+    }
+
+    /* Booking Block & Contact Info */
+    .booking-contact-layout {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 60px;
+    }
+    .booking-lead-card {
+      background: var(--forest);
+      color: var(--white);
+      border-radius: 24px;
+      padding: 50px;
+      box-shadow: 0 20px 40px rgba(27, 51, 44, 0.15);
+      position: relative;
+      overflow: hidden;
+    }
+    .booking-lead-card h3 {
+      color: var(--white);
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+    .booking-lead-card p {
+      font-size: 15px;
+      opacity: 0.85;
+      margin-bottom: 40px;
+    }
+    .booking-lead-btns {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .booking-lead-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 16px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 14px;
+      transition: var(--transition);
+      border: 1px solid transparent;
+    }
+    .booking-btn-phone {
+      background: var(--wood);
+      color: var(--white);
+    }
+    .booking-btn-phone:hover {
+      background: var(--wood-dark);
+      transform: translateY(-2px);
+    }
+    .booking-btn-booking {
+      background: var(--white);
+      color: var(--forest);
+    }
+    .booking-btn-booking:hover {
+      background: var(--light-green);
+      transform: translateY(-2px);
+    }
+    .booking-btn-facebook {
+      background: transparent;
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.3);
+    }
+    .booking-btn-facebook:hover {
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-2px);
+    }
+    .contact-details-box {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .contact-card-info {
+      background: var(--white);
+      border: 1px solid rgba(27, 51, 44, 0.04);
+      padding: 30px;
+      border-radius: 16px;
+      margin-bottom: 24px;
+    }
+    .contact-row {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+    .contact-row:last-child {
+      margin-bottom: 0;
+    }
+    .contact-row-icon {
+      color: var(--wood);
+      margin-top: 4px;
+    }
+    .contact-row-desc h5 {
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: var(--gray-medium);
+      margin-bottom: 2px;
+    }
+    .contact-row-desc p {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--forest);
+    }
+    .map-container {
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid rgba(27, 51, 44, 0.05);
+      height: 220px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.03);
+    }
+
+    /* Footer */
+    footer {
+      background: var(--forest);
+      color: var(--cream);
+      padding: 40px 0;
+      border-top: 1px solid rgba(255, 255, 255, 0.05);
+      font-size: 13px;
+    }
+    .footer-wrapper {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .footer-logo-img {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid rgba(255,255,255,0.2);
+    }
+    .footer-text {
+      font-family: var(--font-serif);
+      font-size: 14px;
+      font-weight: 500;
+    }
+    .footer-copyright {
+      opacity: 0.6;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .attractions-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .about-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .houses-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .kawasaki-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .balia-wrapper {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .booking-contact-layout {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+      .locations-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .reviews-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .attractions-grid {
+        grid-template-columns: 1fr;
+      }
+      section {
+        padding: 60px 0;
+      }
+      .menu-btn {
+        display: flex;
+      }
+      .nav-menu {
+        position: fixed;
+        top: 80px;
+        left: 0;
+        width: 100%;
+        background: var(--forest);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        padding: 24px;
+        display: none;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+        z-index: 999;
+      }
+      .nav-item {
+        color: var(--white);
+        padding: 14px 0;
+        border-bottom: 1px solid rgba(255,255,255,0.06);
+        font-size: 14px;
+      }
+      .nav-item::after {
+        display: none;
+      }
+      .nav-phone {
+        margin-top: 16px;
+        text-align: center;
+        background: var(--wood);
+        color: var(--white);
+      }
+      .menu-checkbox:checked ~ .nav-menu {
+        display: flex;
+      }
+      /* Hamburger transform into X */
+      .menu-checkbox:checked ~ .menu-btn span:nth-child(1) {
+        transform: translateY(7px) rotate(45deg);
+      }
+      .menu-checkbox:checked ~ .menu-btn span:nth-child(2) {
+        opacity: 0;
+      }
+      .menu-checkbox:checked ~ .menu-btn span:nth-child(3) {
+        transform: translateY(-7px) rotate(-45deg);
+      }
+      
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .locations-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-actions {
+        flex-direction: column;
+        gap: 12px;
+      }
+      .booking-lead-card {
+        padding: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="#" class="logo-link">
+        <img class="logo-img" src="https://i.ibb.co/tTfy5fd0/714851103-2345270416001760-8385716424285343026-n.jpg" alt="Zielona Ostoja" />
+        <span class="logo-text">Zielona Ostoja</span>
+      </a>
+      
+      <input type="checkbox" id="menu-toggle" class="menu-checkbox" />
+      <label for="menu-toggle" class="menu-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+      
+      <nav class="nav-menu">
+        <a href="#o-nas" class="nav-item">O Nas</a>
+        <a href="#nasze-domy" class="nav-item">Nasze Domy</a>
+        <a href="#atrakcje" class="nav-item">Atrakcje</a>
+        <a href="#kawasaki" class="nav-item">Kawasaki</a>
+        <a href="#balia" class="nav-item">Balia</a>
+        <a href="#lokalizacja" class="nav-item">Lokalizacja</a>
+        <a href="#galeria" class="nav-item">Galeria</a>
+        <a href="#opinie" class="nav-item">Opinie</a>
+        <a href="tel:661640550" class="nav-phone"><svg width="12" height="12" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="display:inline-block; vertical-align:middle; margin-right:6px; margin-top:-2px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>661 640 550</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <img class="hero-bg" src="https://i.ibb.co/VWgqqGHS/717201021-122105435763345131-8468601345327130512-n.jpg" alt="Widok na jezioro Zielona Ostoja" />
+    <div class="hero-overlay"></div>
+    <div class="container hero-content">
+      <h1 class="hero-title">Zielona Ostoja</h1>
+      <p class="hero-subtitle">Całoroczne domy z prywatnym dostępem do jeziora na Szlaku Wielkich Jezior Mazurskich.</p>
+      
+      <div class="hero-badges">
+        <span class="badge"><span class="badge-icon">✓</span> 5 domów całorocznych</span>
+        <span class="badge"><span class="badge-icon">✓</span> Prywatny pomost</span>
+        <span class="badge"><span class="badge-icon">✓</span> Dostęp do jeziora</span>
+        <span class="badge"><span class="badge-icon">✓</span> Jacuzzi (balia)</span>
+        <span class="badge"><span class="badge-icon">✓</span> Skuter Kawasaki ST 160 (2026)</span>
+      </div>
+      
+      <div class="hero-actions">
+        <a href="#rezerwacja" class="btn btn-wood">Zarezerwuj pobyt</a>
+        <a href="#atrakcje" class="btn btn-secondary" style="color: var(--white); border-color: rgba(255,255,255,0.4);">Zobacz atrakcje</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- O Nas Section -->
+  <section class="section-white" id="o-nas">
+    <div class="container about-grid">
+      <div class="about-text">
+        <span class="section-tag">Slow Living Resort</span>
+        <h2 class="section-title">Oaza ciszy i luksusu w sercu Mazur</h2>
+        <p>Zielona Ostoja to butikowy resort stworzony dla najbardziej wymagających gości poszukujących absolutnego relaksu i bliskości natury. Nasz prywatny kompleks został zaprojektowany w stylu skandynawskiego minimalizmu, doskonale harmonizując z otaczającym krajobrazem.</p>
+        <p>Położenie bezpośrednio nad brzegiem jeziora sprawia, że to idealne miejsce dla osób pragnących uciec od zgiełku miast, planujących rodzinny wypoczynek, romantyczny wyjazd we dwoje, bądź pełne wrażeń aktywne wakacje na wodzie.</p>
+        
+        <div class="about-points">
+          <div class="about-point-item"><div class="about-point-circle"></div> Cisza i prywatność</div>
+          <div class="about-point-item"><div class="about-point-circle"></div> Bezpośrednia linia brzegowa</div>
+          <div class="about-point-item"><div class="about-point-circle"></div> Luksusowe całoroczne wnętrza</div>
+          <div class="about-point-item"><div class="about-point-circle"></div> Niezapomniane zachody słońca</div>
+        </div>
+      </div>
+      <div class="about-img-frame">
+        <img class="about-img" src="https://i.ibb.co/JRFt6PCn/717016692-122105435703345131-1117402685474960552-n.jpg" alt="Zielona Ostoja Domy i Pomost" />
+      </div>
+    </div>
+  </section>
+
+  <!-- Decorative Wave -->
+  <svg class="decor-wave" viewBox="0 0 1440 40">
+    <path d="M0,32L80,26.7C160,21,320,11,480,16C640,21,800,43,960,43C1120,43,1280,21,1360,10.7L1440,0L1440,40L1360,40C1280,40,1120,40,960,40C800,40,640,40,480,40C320,40,160,40,80,40L0,40Z"></path>
+  </svg>
+
+  <!-- Nasze Domy Section -->
+  <section class="section-cream" id="nasze-domy" style="padding-top: 50px;">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Nasza Przestrzeń</span>
+        <h2 class="section-title">Komfort całorocznych willi lakehouse</h2>
+        <p class="section-desc">Oferujemy 5 nowoczesnych, całorocznych domów wykończonych w najwyższym standardzie, zaprojektowanych tak, aby gościć komfortowo nawet do 8 osób.</p>
+      </div>
+
+      <div class="houses-grid">
+        <div class="house-visual">
+          <div class="house-main-card">
+            <img class="house-main-img" src="https://i.ibb.co/xt38rDzL/714343395-122105434863345131-8716541577948663495-n.jpg" alt="Luksusowe wnętrze i taras Zielonej Ostoi" />
+          </div>
+        </div>
+
+        <div class="features-list">
+          <div class="feature-card">
+            <div class="feature-icon-box">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+            </div>
+            <div class="feature-info">
+              <h4>Domy całoroczne premium</h4>
+              <p>Doskonałe ogrzewanie oraz izolacja gwarantują przytulność nawet w środku mroźnej zimy.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-box">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/></svg>
+            </div>
+            <div class="feature-info">
+              <h4>Przestronność dla 8 osób</h4>
+              <p>Optymalny układ sypialni oraz salonu pozwala na komfortowy wypoczynek dużych rodzin lub grup.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-box">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 21v-4m0 0V5a2 2 0 012-2h6.5l1 1H21l-3 6 3 6h-8.5l-1-1H5a2 2 0 00-2 2zm9-13.5V9"/></svg>
+            </div>
+            <div class="feature-info">
+              <h4>Prywatna linia brzegowa</h4>
+              <p>Budzisz się każdego dnia mając taflę jeziora na wyciągnięcie ręki oraz spektakularny widok z okien.</p>
+            </div>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon-box">
+              <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m0-12.728l.707.707m11.314 11.314l.707-.707M12 5a7 7 0 100 14 7 7 0 000-14z"/></svg>
+            </div>
+            <div class="feature-info">
+              <h4>Ekskluzywne tarasy widokowe</h4>
+              <p>Duże przeszklone tarasy ze stylowymi meblami ogrodowymi stworzone do celebrowania porannej kawy.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Atrakcje Section -->
+  <section class="section-white" id="atrakcje">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Aktywność i Relaks</span>
+        <h2 class="section-title">Nielimitowane atrakcje na miejscu</h2>
+        <p class="section-desc">Stworzyliśmy kompletną infrastrukturę rekreacyjną, z której goście mogą korzystać w cenie pobytu, bez konieczności opuszczania obiektu.</p>
+      </div>
+
+      <div class="attractions-grid">
+        <div class="attraction-card">
+          <div class="attraction-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 20H2M10 2l10 13H10V2zM10 15H4l6 5V15z"/></svg>
+          </div>
+          <h3>Prywatny pomost</h3>
+          <p>Molo idealne na połowy, cumowanie oraz obserwowanie spokojnego jeziora.</p>
+        </div>
+ 
+        <div class="attraction-card">
+          <div class="attraction-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"></circle><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </div>
+          <h3>Prywatna plaża</h3>
+          <p>Bezpieczne, piaszczyste wejście do wody tylko dla naszych gości.</p>
+        </div>
+ 
+        <div class="attraction-card">
+          <div class="attraction-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M2 10s3-2 6-2 6 2 12 2M2 14s3-2 6-2 6 2 12 2M2 18s3-2 6-2 6 2 12 2"/></svg>
+          </div>
+          <h3>Kajaki</h3>
+          <p>Eksploruj dzikie zakątki i ciesz się ciszą mazurskich szuwarów.</p>
+        </div>
+ 
+        <div class="attraction-card">
+          <div class="attraction-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="5.5" cy="17.5" r="2.5"/><circle cx="18.5" cy="17.5" r="2.5"/><path d="M15 17.5L13 11H7l-3 6.5M12 11h3.5l2 3M17 11h1M7 11L9.5 5h3l1.5 3.5"/></svg>
+          </div>
+          <h3>Rowerki wodne</h3>
+          <p>Znakomity relaks i zabawa na wodzie dla całej rodziny.</p>
+        </div>
+ 
+        <div class="attraction-card">
+          <div class="attraction-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 15h18l-3 5H6l-3-5zM12 4v11m0-11l6 3H12V4z"/></svg>
+          </div>
+          <h3>Łódka</h3>
+          <p>Tradycyjne wioślarstwo dla wielbicieli klasycznego wypoczynku.</p>
+        </div>
+ 
+        <div class="attraction-card">
+          <div class="attraction-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0011 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 11-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 002.5 2.5z"/></svg>
+          </div>
+          <h3>Miejsce na ognisko</h3>
+          <p>Wyznaczone kręgi ogniskowe z zapasem drewna na długie, ciepłe wieczory.</p>
+        </div>
+ 
+        <div class="attraction-card">
+          <div class="attraction-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v20M17 5H7a3 3 0 00-3 3v2h16V8a3 3 0 00-3-3zM8 15h8m-8 3h8"/></svg>
+          </div>
+          <h3>Grill</h3>
+          <p>Stylowe, profesjonalne stanowiska grillowe na terenie ogrodu.</p>
+        </div>
+ 
+        <div class="attraction-card">
+          <div class="attraction-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 12v6a2 2 0 002 2h12a2 2 0 002-2v-6m-16 0h16M9 6v3M12 6v3M15 6v3"/></svg>
+          </div>
+          <h3>Balia (jacuzzi)</h3>
+          <p>Gorąca kąpiel bezpośrednio przy jeziorze, o każdej porze roku.</p>
+        </div>
+ 
+        <div class="attraction-card">
+          <div class="attraction-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2v3m0 14v3M4.22 4.22l2.12 2.12M17.66 17.66l2.12 2.12M1 12h3M20 12h3M4.22 19.78l2.12-2.12M17.66 6.34l2.12-2.12M18 12a6 6 0 11-12 0"/></svg>
+          </div>
+          <h3>Zachody słońca</h3>
+          <p>Speptakularne widowisko gry świateł na wodzie każdego wieczoru.</p>
+        </div>
+ 
+        <div class="attraction-card">
+          <div class="attraction-icon">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2L3 17h18L12 2zM12 17v5"/></svg>
+          </div>
+          <h3>Dzika natura</h3>
+          <p>Śpiew ptaków, czyste powietrze i bliskość mazurskich lasów iglastych.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kawasaki Jet Ski Premium Section -->
+  <section class="section-forest" id="kawasaki">
+    <div class="container kawasaki-wrapper">
+      <div>
+        <span class="section-tag" style="color: var(--wood);">Adrenalina na Wodzie</span>
+        <h2 class="section-title" style="margin-bottom: 24px;">Kawasaki ST 160 (Model 2026)</h2>
+        <p style="opacity: 0.85; margin-bottom: 24px;">Dla miłośników prędkości i wolności przygotowaliśmy fabrycznie nowy, profesjonalny skuter wodny o imponującej mocy 160 KM. Poznaj Szlak Wielkich Jezior z perspektywy fal.</p>
+        <p style="opacity: 0.85; margin-bottom: 30px;">Wynajem skutera jest dostępny również dla osób niebędących gośćmi naszego resortu Zielona Ostoja.</p>
+        
+        <h3 style="font-size: 18px; margin-bottom: 12px; font-family: var(--font-sans); text-transform: uppercase; letter-spacing: 1px;">Cennik Wynajmu</h3>
+        <div class="price-cards">
+          <div class="price-card">
+            <div class="price-label">1 Godzina</div>
+            <div class="price-value">400 zł</div>
+            <div style="font-size: 11px; opacity: 0.7; margin-top: 4px;">+ koszt paliwa</div>
+          </div>
+          <div class="price-card featured">
+            <div class="price-label">Cały Dzień</div>
+            <div class="price-value">900 zł</div>
+            <div style="font-size: 11px; opacity: 0.7; margin-top: 4px;">+ koszt paliwa</div>
+          </div>
+        </div>
+        <p style="font-size: 13px; opacity: 0.7; margin-bottom: 30px;">*Wymagana kaucja zwrotna w wysokości 500 zł.</p>
+
+        <div class="no-license-card">
+          <h4>
+            <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"/></svg>
+            Nie masz patentu?
+          </h4>
+          <p>Nadal możesz przeżyć niesamowitą przygodę na wodzie! Skorzystaj z przejażdżki ze sternikiem lub szalonego przejazdu na dmuchanej kanapie wieloosobowej.</p>
+          <div class="no-license-price">Cena atrakcji: 120 zł / 2 osoby / 10 minut</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Balia Section -->
+  <section class="section-white" id="balia">
+    <div class="container balia-wrapper">
+      <div class="balia-text-content">
+        <span class="section-tag">Zimowy i Letni Relaks</span>
+        <h2 class="section-title">Relaks pod gwiazdami w gorącej balii</h2>
+        <p class="section-desc" style="margin-bottom: 20px;">Wieczorny relaks w gorącej balii z jacuzzi to wyjątkowy rytuał odprężenia. Obserwowanie gwiazd i księżyca odbijających się w tafli jeziora, otulonym ciepłem pary wodnej, to bezcenny moment zapomnienia o codzienności.</p>
+        
+        <div class="balia-price-box">
+          <div>
+            <div style="font-size: 11px; text-transform: uppercase; letter-spacing: 1px; color: var(--gray-medium);">Koszt wynajmu</div>
+            <div class="balia-price-value">300 zł <span style="font-size: 15px; font-weight: normal; font-family: var(--font-sans);">/ doba</span></div>
+          </div>
+        </div>
+
+        <div class="balia-points">
+          <div class="balia-point"><span style="color: var(--wood);">✔</span> Drewno opałowe w cenie</div>
+          <div class="balia-point"><span style="color: var(--wood);">✔</span> Przygotowanie i rozpalenie przez obsługę</div>
+          <div class="balia-point"><span style="color: var(--wood);">✔</span> Komfortowa temperatura przez całą noc</div>
+        </div>
+
+        <a href="#rezerwacja" class="btn btn-primary">Chcę skorzystać</a>
+      </div>
+      
+    </div>
+  </section>
+
+  <!-- Lokalizacja Section -->
+  <section class="section-cream" id="lokalizacja">
+    <div class="container">
+      <div class="section-header" style="margin-bottom: 50px;">
+        <span class="section-tag">Gdzie jesteśmy</span>
+        <h2 class="section-title">W samym sercu Szlaku Jezior</h2>
+        <p class="section-desc">Zielona Ostoja mieści się w malowniczej wsi Prażmowo, strategicznie zlokalizowanej blisko najsłynniejszych mazurskich miast.</p>
+      </div>
+
+      <div class="locations-grid">
+        <div class="location-card">
+          <h3>12 km</h3>
+          <p>od Rynu</p>
+        </div>
+        <div class="location-card">
+          <h3>14 km</h3>
+          <p>od Mikołajek</p>
+        </div>
+        <div class="location-card">
+          <h3>16 km</h3>
+          <p>od Giżycka</p>
+        </div>
+        <div class="location-card" style="background: var(--forest); color: var(--white);">
+          <h3 style="color: var(--wood); font-size: 22px; margin-top: 8px;">Szlak Jezior</h3>
+          <p style="color: var(--white); font-size: 11px;">Wielkich Mazurskich</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria Section -->
+  <section class="section-white" id="galeria">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Wizualna Podróż</span>
+        <h2 class="section-title">Galeria Zielonej Ostoi</h2>
+        <p class="section-desc">Zobacz zdjęcia naszych całorocznych domów, prywatnego pomostu, jeziora i niezapomnianych chwil czekających na Ciebie. Kliknij zdjęcie, aby je powiększyć.</p>
+      </div>
+
+      <div class="gallery-wrapper">
+        <!-- Checkbox Hack for Expandable Gallery -->
+        <input type="checkbox" id="gallery-expand-checkbox" class="gallery-toggle" />
+
+        <div class="gallery-grid">
+          <!-- Item 1 -->
+          <a href="#pic1" class="gallery-item">
+            <img src="https://i.ibb.co/pBGTWCdy/719216631-122105434857345131-8245188395218054021-n.jpg" alt="Zielona Ostoja 1" />
+          </a>
+          <!-- Item 2 -->
+          <a href="#pic2" class="gallery-item">
+            <img src="https://i.ibb.co/xt38rDzL/714343395-122105434863345131-8716541577948663495-n.jpg" alt="Zielona Ostoja 2" />
+          </a>
+          <!-- Item 3 -->
+          <a href="#pic3" class="gallery-item">
+            <img src="https://i.ibb.co/HTmV9pjd/716190154-122105434953345131-8379827662599009310-n.jpg" alt="Zielona Ostoja 3" />
+          </a>
+          <!-- Item 4 -->
+          <a href="#pic4" class="gallery-item">
+            <img src="https://i.ibb.co/NnH19GL9/717400613-122105434947345131-1796701564652810283-n.jpg" alt="Zielona Ostoja 4" />
+          </a>
+          <!-- Item 5 -->
+          <a href="#pic5" class="gallery-item">
+            <img src="https://i.ibb.co/ZRfg5jc7/717202057-122105435037345131-6260935702222385852-n.jpg" alt="Zielona Ostoja 5" />
+          </a>
+          <!-- Item 6 -->
+          <a href="#pic6" class="gallery-item">
+            <img src="https://i.ibb.co/Zz62sPgq/714598853-122105435121345131-577882807955529752-n.jpg" alt="Zielona Ostoja 6" />
+          </a>
+
+          <!-- Hidden Items (initially) -->
+          <!-- Item 7 -->
+          <a href="#pic7" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/Wvb9QT5B/716812795-122105435193345131-4468759124994559334-n.jpg" alt="Zielona Ostoja 7" />
+          </a>
+          <!-- Item 8 -->
+          <a href="#pic8" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/mFXmt7dJ/717202058-122105435217345131-7718081485915999171-n.jpg" alt="Zielona Ostoja 8" />
+          </a>
+          <!-- Item 9 -->
+          <a href="#pic9" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/zTyC2BHx/716911539-122105435295345131-7404516406317626303-n.jpg" alt="Zielona Ostoja 9" />
+          </a>
+          <!-- Item 10 -->
+          <a href="#pic10" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/Q7Bdp2cm/715500946-122105435301345131-6000161537744193676-n.jpg" alt="Zielona Ostoja 10" />
+          </a>
+          <!-- Item 11 -->
+          <a href="#pic11" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/PGrzsstX/716871670-122105435403345131-2976829898844049630-n.jpg" alt="Zielona Ostoja 11" />
+          </a>
+          <!-- Item 12 -->
+          <a href="#pic12" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/ymJLcYQT/716330465-122105435511345131-7398528161466591907-n.jpg" alt="Zielona Ostoja 12" />
+          </a>
+          <!-- Item 13 -->
+          <a href="#pic13" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/bjfSchp1/716987109-122105435601345131-8337937712798611556-n.jpg" alt="Zielona Ostoja 13" />
+          </a>
+          <!-- Item 14 -->
+          <a href="#pic14" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/QvShQWf0/717256741-122105435607345131-8856711471815039159-n.jpg" alt="Zielona Ostoja 14" />
+          </a>
+          <!-- Item 15 -->
+          <a href="#pic15" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/JRFt6PCn/717016692-122105435703345131-1117402685474960552-n.jpg" alt="Zielona Ostoja 15" />
+          </a>
+          <!-- Item 16 -->
+          <a href="#pic16" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/201jZBsh/717066824-122105435709345131-2633422641586956072-n.jpg" alt="Zielona Ostoja 16" />
+          </a>
+          <!-- Item 17 -->
+          <a href="#pic17" class="gallery-item hidden-item">
+            <img src="https://i.ibb.co/VWgqqGHS/717201021-122105435763345131-8468601345327130512-n.jpg" alt="Zielona Ostoja 17" />
+          </a>
+        </div>
+
+        <div class="gallery-btn-wrapper">
+          <label for="gallery-expand-checkbox" class="gallery-label-btn">Pokaż więcej zdjęć <span>↓</span></label>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CSS Lightbox overlays for all 17 images -->
+  <div id="pic1" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/pBGTWCdy/719216631-122105434857345131-8245188395218054021-n.jpg" /></div></div>
+  <div id="pic2" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/xt38rDzL/714343395-122105434863345131-8716541577948663495-n.jpg" /></div></div>
+  <div id="pic3" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/HTmV9pjd/716190154-122105434953345131-8379827662599009310-n.jpg" /></div></div>
+  <div id="pic4" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/NnH19GL9/717400613-122105434947345131-1796701564652810283-n.jpg" /></div></div>
+  <div id="pic5" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/ZRfg5jc7/717202057-122105435037345131-6260935702222385852-n.jpg" /></div></div>
+  <div id="pic6" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/Zz62sPgq/714598853-122105435121345131-577882807955529752-n.jpg" /></div></div>
+  <div id="pic7" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/Wvb9QT5B/716812795-122105435193345131-4468759124994559334-n.jpg" /></div></div>
+  <div id="pic8" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/mFXmt7dJ/717202058-122105435217345131-7718081485915999171-n.jpg" /></div></div>
+  <div id="pic9" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/zTyC2BHx/716911539-122105435295345131-7404516406317626303-n.jpg" /></div></div>
+  <div id="pic10" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/Q7Bdp2cm/715500946-122105435301345131-6000161537744193676-n.jpg" /></div></div>
+  <div id="pic11" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/PGrzsstX/716871670-122105435403345131-2976829898844049630-n.jpg" /></div></div>
+  <div id="pic12" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/ymJLcYQT/716330465-122105435511345131-7398528161466591907-n.jpg" /></div></div>
+  <div id="pic13" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/bjfSchp1/716987109-122105435601345131-8337937712798611556-n.jpg" /></div></div>
+  <div id="pic14" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/QvShQWf0/717256741-122105435607345131-8856711471815039159-n.jpg" /></div></div>
+  <div id="pic15" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/JRFt6PCn/717016692-122105435703345131-1117402685474960552-n.jpg" /></div></div>
+  <div id="pic16" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/201jZBsh/717066824-122105435709345131-2633422641586956072-n.jpg" /></div></div>
+  <div id="pic17" class="lightbox"><a href="#galeria" class="lightbox-close-zone"></a><div class="lightbox-content"><a href="#galeria" class="lightbox-close-btn">&times;</a><img class="lightbox-img" src="https://i.ibb.co/VWgqqGHS/717201021-122105435763345131-8468601345327130512-n.jpg" /></div></div>
+
+  <!-- Opinie Section -->
+  <section class="section-cream" id="opinie">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Rekomendacje</span>
+        <h2 class="section-title">Co mówią nasi goście</h2>
+        <p class="section-desc">Prawdziwe opinie odwiedzających nasz resort są najlepszym dowodem na jakość wypoczynku, jaką oferujemy.</p>
+      </div>
+
+      <div class="booking-highlight">
+        <div class="booking-score">9.4</div>
+        <div class="booking-text">
+          <h4>Wyjątkowa Ocena na Booking.com</h4>
+          <p>Średnia ocena 9.4 / 10 na podstawie ponad 50 niezależnych opinii naszych gości.</p>
+        </div>
+      </div>
+
+      <div class="reviews-grid">
+        <!-- Review 1 -->
+        <div class="review-card">
+          <p class="review-quote">„Polecam skuter wodny. Mocna maszyna, która sprawia dużo radości na wodzie. Bardzo dobry i łatwy kontakt z właścicielami.”</p>
+          <div class="review-author">
+            <div class="review-author-avatar">JN</div>
+            <div class="review-author-info">
+              <h5>Janusz N.</h5>
+              <p>Opinia z Facebooka</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+          <p class="review-quote">„Bardzo polecam ośrodek Zielona Ostoja, domek w najwyższym standardzie. Skorzystałem również z usługi wypożyczenia skutera wodnego – świetna atrakcja!”</p>
+          <div class="review-author">
+            <div class="review-author-avatar">AK</div>
+            <div class="review-author-info">
+              <h5>Adrian K.</h5>
+              <p>Opinia z Facebooka</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+          <p class="review-quote">„Super miejsce, bardzo mili właściciele, domki świetnie wyposażone, miejsce na ognisko, grilla, prywatna plaża, kajaki, rowery wodne, skuter. Mega! Wracamy tam w tym roku.”</p>
+          <div class="review-author">
+            <div class="review-author-avatar">MG</div>
+            <div class="review-author-info">
+              <h5>Monika G.</h5>
+              <p>Opinia z Facebooka</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Rezerwacja i Kontakt Section -->
+  <section class="section-white" id="rezerwacja" style="padding-bottom: 80px;">
+    <div class="container booking-contact-layout">
+      <!-- Direct Action Card -->
+      <div class="booking-lead-card" id="rezerwuj">
+        <span class="section-tag" style="color: var(--wood);">Czas na rezerwację</span>
+        <h3>Zarezerwuj swój pobyt już dziś</h3>
+        <p>Skontaktuj się bezpośrednio z nami, aby zarezerwować dom na dogodny termin lub zapytać o wynajem skutera. Odpowiadamy błyskawicznie!</p>
+        
+        <div class="booking-lead-btns">
+          <a href="tel:661640550" class="booking-lead-btn booking-btn-phone">
+            <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="margin-right:6px; display:inline-block; vertical-align:middle;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>Zadzwoń (Rezerwacja domów): 661 640 550
+          </a>
+          <a href="https://www.booking.com/hotel/pl/zielona-ostoja-domy-caloroczne.pl.html" target="_blank" rel="noopener noreferrer" class="booking-lead-btn booking-btn-booking">
+            Rezerwuj przez Booking.com &rarr;
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61590353954076" target="_blank" rel="noopener noreferrer" class="booking-lead-btn booking-btn-facebook">
+            Nasz profil na Facebooku &rarr;
+          </a>
+        </div>
+      </div>
+
+      <!-- Contact Details -->
+      <div class="contact-details-box" id="kontakt">
+        <div class="contact-card-info">
+          <!-- Row 1 -->
+          <div class="contact-row">
+            <div class="contact-row-icon">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="margin-top:2px;"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+            </div>
+            <div class="contact-row-desc">
+              <h5>Adres Resortu</h5>
+              <p>Prażmowo 1, 11-520 Ryn (gmina Ryn)</p>
+            </div>
+          </div>
+          <!-- Row 2 -->
+          <div class="contact-row">
+            <div class="contact-row-icon">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="margin-top:2px;"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+            </div>
+            <div class="contact-row-desc">
+              <h5>Skuter Wodny (Wynajem)</h5>
+              <p>+48 723 727 475</p>
+            </div>
+          </div>
+          <!-- Row 3 -->
+          <div class="contact-row">
+            <div class="contact-row-icon">
+              <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" style="margin-top:2px;"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div class="contact-row-desc">
+              <h5>E-mail</h5>
+              <p>m-waszczyn11@wp.pl</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Embedded Map -->
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d11821.144463428612!2d21.611181!3d53.896781!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x46e19df2d94cf3fb%3A0xe549cfc3a2f7f90e!2zUHJhxbxtb3dvIDEsIDExLTUyMCBSeW5h!5e0!3m2!1spl!2spl!4v1710000000000!5m2!1spl!2spl" 
+            width="100%" 
+            height="100%" 
+            style="border:0;" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-wrapper">
+      <div class="footer-logo">
+        <img class="footer-logo-img" src="https://i.ibb.co/tTfy5fd0/714851103-2345270416001760-8385716424285343026-n.jpg" alt="Zielona Ostoja" />
+        <span class="footer-text">Zielona Ostoja</span>
+      </div>
+      <div class="footer-copyright">
+        &copy; 2026 Zielona Ostoja. Wszystkie prawa zastrzeżone. Design: Boutique Lake Resort Premium.
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
